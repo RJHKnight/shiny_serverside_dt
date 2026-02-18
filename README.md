@@ -76,7 +76,7 @@ LIMIT 25 OFFSET 0
 When using `serverSide: true`, DataTables expects data in an **array-of-arrays** format (row-major), not an array of objects:
 
 ```javascript
-// ✅ Correct format (array-of-arrays)
+// Correct format (array-of-arrays)
 {
   "data": [
     ["1", "Item_1", "A", "123.45", "2020-01-01", "Active"],
@@ -84,7 +84,7 @@ When using `serverSide: true`, DataTables expects data in an **array-of-arrays**
   ]
 }
 
-// ❌ Incorrect format (array of objects)
+// Incorrect format (array of objects)
 {
   "data": [
     {"id": "1", "name": "Item_1", ...},
@@ -203,7 +203,3 @@ Use `RMySQL::MySQL()` driver. Similar connection pattern applies.
 - `DT`: DataTables wrapper for R
 - `DBI`: Database interface abstraction
 - `RSQLite`: SQLite driver (or equivalent for your database)
-
-## License
-
-[Specify your license here]
