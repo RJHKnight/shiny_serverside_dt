@@ -1,0 +1,13 @@
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# R files
+.Rhistory
+.RData
+.Ruserdata
+
+# Shiny
+rsconnect/
+
